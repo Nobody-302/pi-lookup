@@ -1,6 +1,8 @@
-# pi-openserp
+# pi-lookup
 
-Web search for Pi without an API key or a paid plan. It uses [OpenSERP](https://github.com/karust/openserp), a search server that runs on your own computer.
+Web search for Pi without an API key or a paid plan. It uses [OpenSERP](https://github.com/karust/openserp), a search server by karust that runs on your own computer.
+
+This is an unofficial extension. It is not made by or connected to the OpenSERP project.
 
 ## Install
 
@@ -13,7 +15,7 @@ docker run -d --name openserp --restart unless-stopped -p 127.0.0.1:7000:7000 ka
 Then:
 
 ```bash
-pi install git:github.com/Nobody-302/pi-openserp
+pi install git:github.com/Nobody-302/pi-lookup
 ```
 
 Tested with Pi 1.12.
@@ -22,15 +24,10 @@ Tested with Pi 1.12.
 
 - **`web_search`**: titles, links and short snippets.
 - **`web_read`**: one public web page as plain text, in parts if it is long. Text that the page hides from people is marked, and invisible characters are removed. Both are common places to hide orders for an AI.
-- **`/research <question>`**: has the agent run several searches, read at least 8 pages, cross-check claims, and write a report with sources.
 
 `web_read` refuses addresses on your computer and local network. That is a safety net, not a firewall: a DNS server that changes its answer at the right moment can get past it.
 
-If you already have other `web_search` and `web_read` tools and want only `/research`, load only that file in `settings.json`:
-
-```json
-{ "packages": [{ "source": "git:github.com/Nobody-302/pi-openserp", "extensions": ["src/research.ts"] }] }
-```
+For a `/research` command that uses these tools, see [pi-deep-dive](https://github.com/Nobody-302/pi-deep-dive).
 
 ## Settings
 

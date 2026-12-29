@@ -1,24 +1,23 @@
 {
-  "name": "pi-openserp",
+  "name": "pi-lookup",
   "version": "0.1.0",
-  "description": "Free web search and page reading through a local OpenSERP server, plus a /research command",
+  "description": "Web search and page reading for Pi, free and without an API key, through your own OpenSERP server",
   "type": "module",
   "license": "MIT",
   "author": "Nobody-302",
-  "homepage": "https://github.com/Nobody-302/pi-openserp#readme",
+  "homepage": "https://github.com/Nobody-302/pi-lookup#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Nobody-302/pi-openserp.git"
+    "url": "git+https://github.com/Nobody-302/pi-lookup.git"
   },
   "bugs": {
-    "url": "https://github.com/Nobody-302/pi-openserp/issues"
+    "url": "https://github.com/Nobody-302/pi-lookup/issues"
   },
   "keywords": [
     "pi-package",
     "pi-extension",
     "web-search",
-    "openserp",
-    "research"
+    "openserp"
   ],
   "files": [
     "src",
@@ -26,8 +25,7 @@
   ],
   "pi": {
     "extensions": [
-      "./src/web-search.ts",
-      "./src/research.ts"
+      "./src/web-search.ts"
     ]
   },
   "engines": {
