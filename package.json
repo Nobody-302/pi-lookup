@@ -1,0 +1,53 @@
+{
+  "name": "pi-openserp",
+  "version": "0.1.0",
+  "description": "Free web search and page reading through a local OpenSERP server, plus a /research command",
+  "type": "module",
+  "license": "MIT",
+  "author": "Nobody-302",
+  "homepage": "https://github.com/Nobody-302/pi-openserp#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Nobody-302/pi-openserp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Nobody-302/pi-openserp/issues"
+  },
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "web-search",
+    "openserp",
+    "research"
+  ],
+  "files": [
+    "src",
+    "CHANGELOG.md"
+  ],
+  "pi": {
+    "extensions": [
+      "./src/web-search.ts",
+      "./src/research.ts"
+    ]
+  },
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "scripts": {
+    "test": "node --test",
+    "typecheck": "tsc"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "typebox": "*"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-coding-agent": "^1.12.0",
+    "typebox": "*",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
