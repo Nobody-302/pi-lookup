@@ -1,5 +1,7 @@
 # pi-lookup
 
+> **Early version.** It works in my tests, but so far only on Windows and with Pi 1.12. If something breaks or is confusing, please [report it](https://github.com/Nobody-302/pi-lookup/issues/new/choose). Ideas are welcome too.
+
 Web search for Pi without an API key or a paid plan. It uses [OpenSERP](https://github.com/karust/openserp), a search server by karust that runs on your own computer.
 
 This is an unofficial extension. It is not made by or connected to the OpenSERP project.
